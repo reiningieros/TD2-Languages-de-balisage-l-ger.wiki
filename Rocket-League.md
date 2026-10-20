@@ -45,5 +45,3 @@ Grâce à son gameplay rapide et spectaculaire, le jeu a donné naissance à une
 - https://fr.wikipedia.org/wiki/Rocket_League
 - https://parlonsesport.com/rocket-league-tout-savoir-sur-le-jeu-de-psyonix/
 - https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026
-
-<img width="193" height="148" alt="image" src="https://github.com/user-attachments/assets/84bbd0ce-6cdc-433a-9854-06bf4f1ba9d8" />
