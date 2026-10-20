@@ -41,3 +41,7 @@ Les modes de jeu les plus courants sont le **1v1**, le **2v2** et le **3v3**.
 Grâce à son gameplay rapide et spectaculaire, le jeu a donné naissance à une scène compétitive mondiale avec les **Rocket League Championship Series (RLCS)**.
 
 --- 
+## Source 
+- https://fr.wikipedia.org/wiki/Rocket_League
+- https://parlonsesport.com/rocket-league-tout-savoir-sur-le-jeu-de-psyonix/
+- https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026
